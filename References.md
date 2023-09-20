@@ -6,5 +6,6 @@
 # C++ References
 * https://www.toptal.com/c-plus-plus/c-plus-plus-understanding-compilation
 
-# Other
-*https://scratchapixel.com/lessons/3d-basic-rendering/introduction-acceleration-structure/bounding-volume-hierarchy-BVH-part2.html
+# Ray Tracing Blogs
+* https://scratchapixel.com/index.html
+* [Introduction to Acceleration Structures](https://scratchapixel.com/lessons/3d-basic-rendering/introduction-acceleration-structure/introduction.html)
