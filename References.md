@@ -10,6 +10,8 @@
 # Ray Tracing Blogs
 * https://scratchapixel.com/index.html
 * [Introduction to Acceleration Structures](https://scratchapixel.com/lessons/3d-basic-rendering/introduction-acceleration-structure/introduction.html)
+* [What is SIMD? Abusing Vector Instructions Across Threads for Ray Tracing](https://www.youtube.com/watch?v=ulmjqD6Y4do)
+* https://github.com/imalexlee/dot-prod-drag-race
 
 # CMake References
 * https://cliutils.gitlab.io/modern-cmake/
